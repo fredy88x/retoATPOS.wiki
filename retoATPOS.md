@@ -7,5 +7,4 @@ Descripcion del experimento
 Que hipotesis (Punto Critco) va a validarse
 ## Diagramas de Arquitectura
 Los diagramas de  los modelos de arquitectura con LucidChart
-![Redundancia Pasiva][gif1]
-[gif1]:<https://www.wnpower.net/mx/wp-content/uploads/sites/8/2018/06/failover.gif> "Imagen de redundancia pasiva"
+![Imagen de redundancia pasiva](https://www.wnpower.net/mx/wp-content/uploads/sites/8/2018/06/failover.gif )
